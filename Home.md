@@ -1,1 +1,3 @@
-Welcome to the BlueArchivesCraftModpack wiki!
+欢迎来到蔚蓝档案x我的世界的世界
+
+你准备好成为蔚蓝档案传奇了吗
